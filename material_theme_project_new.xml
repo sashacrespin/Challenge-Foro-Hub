@@ -1,0 +1,179 @@
+/* =========================
+   BLOG / LISTADO
+========================= */
+
+.blog {
+  max-width: 1440px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* =========================
+   HEADER BLOG
+========================= */
+
+.blog-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.blog-header h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.blog-header p {
+  opacity: 0.8;
+}
+
+/* =========================
+   FILTROS
+========================= */
+
+.blog-filters {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.blog-filters input,
+.blog-filters select {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 15px;
+  min-width: 220px;
+}
+
+.blog-filters input:focus,
+.blog-filters select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* =========================
+   POSTS (MISMO FORMATO INDEX)
+========================= */
+
+.posts-grid {
+  display: block;              /* 🔴 no grid */
+  padding: 10px 0;
+}
+
+/* =========================
+   POST CARD (CLON INDEX)
+========================= */
+
+.post-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 20px 20px 50px;
+  margin-bottom: 20px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,.12);
+  border-color: var(--primary);
+}
+
+/* =========================
+   BARRA DE CATEGORÍA
+========================= */
+
+.post-card .category-tab {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 100%;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+/* =========================
+   TIPOGRAFÍA INTERNA
+========================= */
+
+.post-card h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+.post-card p {
+  font-size: 1.5rem;
+  line-height: 1.5em;
+}
+
+/* =========================
+   RESPONSIVE (INDEX STYLE)
+========================= */
+
+@media (max-width: 768px) {
+
+  .post-card {
+    padding: 15px 15px 15px 45px;
+  }
+
+  .post-card .category-tab {
+    width: 6px;
+  }
+
+  .post-card h2 {
+    font-size: 1.8rem;
+  }
+
+  .post-card p {
+    font-size: 1.1rem;
+  }
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+.fade-in {
+  animation: fadeIn .6s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delay-1 { animation-delay: .1s; }
+.delay-2 { animation-delay: .2s; }
+.delay-3 { animation-delay: .3s; }
+
+/* =========================
+   LOAD MORE
+========================= */
+
+.load-more-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.load-more-container button {
+  cursor: pointer;
+}
